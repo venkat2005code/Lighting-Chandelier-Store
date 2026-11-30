@@ -606,3 +606,7 @@ a[href^="tel:"] { unicode-bidi: isolate; direction: ltr; }
 .hero-video { pointer-events: none; opacity: 0; transition: opacity .8s ease; }
 .hero-video.is-playing { opacity: 1; }
 @media (max-width: 767px), (prefers-reduced-motion: reduce) { .hero-video { display: none; } }
+
+/* LTR and theme buttons: always the same size and the same shape as each other */
+[data-dir-toggle], [data-theme-toggle] { flex: none !important; box-sizing: border-box; aspect-ratio: 1 / 1 !important; width: auto !important; min-width: 0 !important; padding-inline: 0 !important; display: inline-flex; align-items: center; justify-content: center; gap: 0; }
+[data-dir-toggle] { letter-spacing: 0; }
